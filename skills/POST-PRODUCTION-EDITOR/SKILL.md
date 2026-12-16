@@ -80,4 +80,25 @@ Follow `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` as a mandatory channel-wide 
 - Use silence deliberately; avoid constant generic ambience and licensed-asset uncertainty.
 - Deliver editable source, reproducible manifest/commands, cue sheets, proofread subtitles, final render and QA report.
 - Watch/listen to the complete export, not just a metadata probe or sample frame.
-undefined
+
+## EP02 Persian typography and Captain captions
+- Keep the edit, titles, labels and subtitles in Persian, consistent with EP01.
+- Use **Vazirmatn** as the primary Persian typeface; use its weights for hierarchy rather than mixing unrelated fonts.
+- Ensure true RTL shaping, alignment, punctuation, safe margins and legibility.
+- Captain/on-screen captions must match the approved ElevenLabs narration word-for-word, but use plain Persian **without harakat**. Do not paraphrase, reorder or rewrite; adjust segmentation and timing instead.
+- Keep pronunciation diacritics from the ElevenLabs source out of Captain captions. Do not subtitle bracketed delivery directions or editor notes.
+
+## Exact narration-source handling
+The exact final Persian text submitted to ElevenLabs is not currently stored in the EP02 repository files. Do not reconstruct or invent it.
+- Obtain the exact submitted text and preserve it verbatim in `episodes/EP02-NARRATION-ELEVENLABS-SOURCE.md`.
+- Store two separate versions: the exact ElevenLabs input (retaining the diacritics actually used) and the Captain/caption copy with harakat removed only. Keep all wording and order otherwise identical.
+- Verify the transcript against the actual audio. Report discrepancies; do not silently alter either source.
+- Until the exact text is supplied, mark transcript/subtitle creation BLOCKED / NOT VERIFIED; continue independent preparation.
+
+## Professional motion design and skill use
+- Read the repo's `AGENTS.md`, `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`, episode record and this skill. Inspect available project skills and installed editing tools; read and apply relevant FFmpeg, Remotion, compositing, motion-graphics, audio, subtitle and QA instructions when available.
+- Design shot-specific professional movement: eased 2.5D camera moves, depth-aware push/pull, clean parallax, motivated reveals, tracked callouts, animated maps/timelines, layered atmosphere, particles/embers, firelight interaction, masking and compositing where justified.
+- Document each shot's purpose, focal point, movement, scale, easing, depth/layers, effects, transition and technical risks. Vary the motion grammar; do not reuse one preset for every image.
+- Preserve perspective, occlusion, lighting, scale and color. Protect Morakab and architectural geometry. Animate only the approved stills and designed post-production layers; **no generated video clips**.
+- Use clean masks, stable tracking, controlled keyframes and restrained motion blur. Inspect warping, halos, flicker, banding and edge artifacts at full resolution.
+- Test representative complex effects before applying them throughout the episode. Preserve editable source and reproducible commands. Never claim to have used a skill/tool that was not actually available and applied.
