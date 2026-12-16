@@ -80,3 +80,7 @@ Never invent assets, timestamps, analytics, release dates or episode details. Se
 - `episodes/EP01-ACHAEMENID-WAKEUP.md`, `episodes/EP02-PERSEPOLIS-FIRE.md`: episode records
 - `skills/README.md`: curated external tools and custom skills
 - `skills/*/SKILL.md`: channel-specific agent playbooks
+
+
+### 🎬 Cinematic editing quality bar
+Every edit must follow [`docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`](docs/CINEMATIC-POST-PRODUCTION-STANDARD.md). The target is a crafted cinematic historical film—not a slideshow. Editors must proactively shape retention, pacing, motion graphics, sound design, transitions and full-playback QA while preserving approved story and historical accuracy.
