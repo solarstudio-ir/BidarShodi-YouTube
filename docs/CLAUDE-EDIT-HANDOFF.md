@@ -91,3 +91,26 @@ Follow `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` before making editorial deci
 - Complete a full watch/listen of the exported file and report actual QA results.
 
 Claude should make professional editorial decisions independently within the approved story and asset constraints. Ask only when a missing input or proposed change materially affects the approved creative direction, source integrity, privacy, cost or irreversible work.
+
+## Persian edit, Captain captions and professional motion — mandatory EP02 additions
+
+### Language and typography
+- The complete edit language is Persian, consistent with EP01. Use **Vazirmatn** as the only primary Persian typeface, using its font weights for hierarchy.
+- Titles, captions, labels and graphics must be RTL-correct, readable and visually consistent with EP01. Keep typography restrained and cinematic.
+- Captain/on-screen captions must use plain Persian **without harakat**. They must match the approved ElevenLabs narration word-for-word; do not paraphrase, reorder or rewrite. Fit captions by changing segmentation/timing, not wording.
+- Pronunciation diacritics used in the ElevenLabs input stay in the voice-source copy only. Do not carry them into Captain captions. Do not subtitle bracketed delivery directions or editorial notes.
+
+### Exact ElevenLabs narration text is a required source
+The exact final Persian text submitted to ElevenLabs is not currently stored in the repository. Do not recreate it from the episode summary or invent missing wording.
+- Obtain the exact submitted text and preserve it verbatim in `episodes/EP02-NARRATION-ELEVENLABS-SOURCE.md`.
+- Keep an exact ElevenLabs-input version (including the diacritics actually used) and a separate Captain/caption version with harakat removed only; wording and order must remain identical.
+- Align the transcript and captions against both the verified source text and actual audio. Report discrepancies rather than silently changing either.
+- Until the exact source is available, transcript/subtitle work is BLOCKED / NOT VERIFIED. Other independent edit preparation may continue.
+
+### Professional motion-design execution using installed skills
+- Read the repository's `AGENTS.md`, cinematic post-production standard and post-production editor skill before editing. Inspect the project's available skills and installed tools; read and apply relevant FFmpeg, Remotion, compositing, motion graphics, sound and subtitle skills/instructions when available.
+- Design shot-specific professional movement: eased 2.5D camera moves, depth-aware push/pull, clean parallax, motivated reveals, tracked callouts, animated maps/timelines, layered atmosphere, particles/embers, firelight interaction, masking and compositing where justified by the source.
+- For every shot document purpose, focal point, movement, scale, easing, depth/layers, effects, transition and risk. Vary movement; do not apply one preset to all images.
+- Maintain correct perspective, occlusion, lighting, scale and color. Protect Morakab and architectural geometry. No generated video clips: animate only the approved stills and designed post-production layers.
+- Use clean masks, stable tracking, controlled keyframes and restrained motion blur. Check for warping, halos, flicker, banding and edge artifacts at full resolution.
+- Test representative complex effects before scaling up. Preserve editable project/source files and reproducible commands. Never claim to have used a skill/tool that was not actually available and applied.
