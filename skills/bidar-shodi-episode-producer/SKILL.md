@@ -35,3 +35,7 @@ Act as a coordinator across specialist roles. Select and load only the relevant 
 - Proposed next actions
 - Files to create/update
 - Approval request (one focused question if necessary)
+
+
+## Mandatory editing quality
+For every post-production task, load `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` and `skills/POST-PRODUCTION-EDITOR/SKILL.md`. The editor must work proactively at senior documentary-editor / motion-designer level. The goal is a cinematic, retention-aware story—not a slideshow. Review the opening 30 seconds, remove dead or repetitive passages, vary shot grammar and sound, design intentional motion and graphics, and complete full-playback QA. Preserve approved creative decisions, historical uncertainty and all episode-specific asset constraints.
