@@ -83,3 +83,10 @@ Check:
 
 ### محدودیت قطعی اپیزود دوم
 ۴۲ تصویر ثابت، ۷ بخش و بدون استفاده از کلیپ‌های ویدیویی کوتاه تولیدشده. زمان هدف ۶ تا ۸ دقیقه است. فایل صوتی و تصاویر واقعی باید بررسی شوند؛ تایم‌کد یا نام فایل را حدس نزنید.
+
+
+## Mandatory cinematic post-production standard
+All edits must follow `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`. Claude and other editing agents are expected to act as senior editors and motion designers: shape a compelling cold open, maintain narrative momentum, vary shot grammar, create intentional motion for stills, design restrained and believable composites, build a layered soundscape and perform full-playback editorial and technical QA. A sequence of images with repetitive zooms, generic transitions or unmotivated effects is not an acceptable final edit.
+
+The editor must proactively identify and improve weak or repetitive passages, while preserving approved story decisions, source assets, historical uncertainty and character continuity. Review the first 30 seconds separately for hook clarity and retention. Do not manufacture activity with arbitrary cuts.
+
