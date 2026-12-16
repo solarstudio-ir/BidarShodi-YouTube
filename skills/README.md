@@ -3,6 +3,7 @@
 This is a **curated routing catalog**, not a claim that every item is installed. Always check the upstream README, current release, supported agent, platform prerequisites and license before installation. Prefer the narrowest maintained tool that solves the task. Do not install every item by default.
 
 ## A. Channel-native skills in this repository
+- `bidar-shodi-episode-producer`: orchestrates the complete episode workflow; portable skill under `skills/bidar-shodi-episode-producer/SKILL.md`.
 These are original Bidar Shodi playbooks, designed to be portable across agents. Read the matching `SKILL.md`:
 - `CHANNEL-STRATEGIST`: channel strategy, topic research, packaging and ideation.
 - `HISTORICAL-RESEARCHER`: primary-source and archaeology-aware fact checking.
