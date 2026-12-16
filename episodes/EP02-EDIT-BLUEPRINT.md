@@ -247,3 +247,32 @@ Claude must act as a senior motion designer and use the repository's installed s
 7. Use professional motion curves (eased acceleration/deceleration), deliberate keyframe spacing, clean masks/edges, stable tracking, subtle motion blur only where it improves realism, and restrained compositing. Review at full resolution for warping, halos, flicker, banding and edge artifacts.
 8. Create a small style test / representative motion proof before applying a complex technique across the episode. Keep editable source and reproducible project files. If a required skill/tool is unavailable, state that accurately and use a documented alternative; never pretend a tool or plugin exists.
 
+## 13. CAPTAIN VISUAL STYLE — REFERENCE IMAGE LOCKED
+
+Primary visual reference: repository-root image `captain o negah.PNG`. The editor must open and inspect this exact reference before grading, typography design or motion tests. This is the intended Captain visual language—not merely a subtitle preset and not a generic “captain” character theme.
+
+### Visual identity to preserve
+- **Illustration/rendering:** cinematic, hand-painted / painterly 2D animation-frame aesthetic. Keep visible organic brush/ink texture and softly illustrated edges; do not turn the episode into photorealistic live action, glossy 3D, flat vector art or generic AI-video styling.
+- **Palette:** warm amber, honey-gold, sepia, aged wood, ochre and deep umber. Shadows may remain rich and dark, but the overall image should retain warm luminous highlights and nuanced brown midtones. Avoid cold blue/teal grading.
+- **Lighting:** soft directional golden light, gentle bloom, luminous highlights and natural falloff. Preserve motivated light sources and believable shadow direction.
+- **Depth and composition:** cinematic layered staging, foreground framing/occlusion, clear subject separation, shallow depth of field and softly defocused backgrounds where the source supports it. Use negative space and framing to guide the eye toward Morakab.
+- **Atmosphere:** restrained dust motes, floating particles, subtle haze and soft film-like texture only where motivated. These details must enrich the frame, never become a repetitive overlay.
+- **Morakab:** preserve the approved black ink-drop silhouette, bright expressive eyes and established scarf/costume. Do not add a mouth, nose, pupils or other unapproved facial features. Keep character proportions and design consistent across all 42 stills.
+- **Historical environments:** retain the same painterly treatment while respecting the episode's Achaemenid/Persepolis setting. Do not let effects or grading erase architectural detail.
+
+### Captain captions / typography
+- Reproduce the reference's bold, highly legible Persian caption treatment: warm ivory/cream text, substantial dark brown/near-black outline and a controlled soft shadow for separation from busy imagery.
+- Use Vazirmatn; choose weight and outline thickness to remain readable at phone size. Keep correct RTL shaping, clean line breaks and consistent placement in the lower safe area.
+- Caption wording remains the exact approved ElevenLabs narration, in plain Persian without harakat. Do not paraphrase or add decorative words.
+- Keep captions clear of Morakab's eyes/face and important story details. Use the reference as the style anchor, but adapt placement shot-by-shot when the composition requires it.
+- Do not add unnecessary boxes, karaoke word-highlighting, bouncing letters, neon/glow treatments or modern social-media caption effects.
+
+### Motion must belong to this visual world
+- Animate the stills with deliberate, professional 2.5D camera language: subtle push/pull, pans, layered parallax and motivated reveals. Motion should feel like a carefully directed animated film camera moving through a painted scene—not a slideshow zoom.
+- Keep movement smooth and weighty with polished easing; use restrained depth separation and avoid warping the painterly artwork.
+- Dust, haze, embers, smoke and firelight must share the image's warm illustrated material language, perspective, depth and lighting. Do not paste photorealistic stock effects over painterly scenes.
+- Preserve the reference's warm, soft, atmospheric quality during transitions and compositing. Avoid abrupt digital effects, excessive shake, hard artificial sharpening, cold grading and flashy transitions.
+- Create a representative style test using one close-up of Morakab and one wide architectural shot. Compare both directly against `captain o negah.PNG` before applying the look to the full episode.
+
+### Approval / QA rule
+The Captain PNG is the visual source of truth. Before final render, review representative frames side-by-side with it for palette, painterly texture, lighting, depth, character consistency and caption treatment. If a creative choice conflicts with the reference, preserve the Captain identity unless the user explicitly approves a change.
