@@ -1,0 +1,49 @@
+---
+name: bidar-shodi-post-production-editor
+description: Prepare and execute cinematic edits for Bidar Shodi, including still-image animation, audio design, subtitles, FFmpeg/Remotion handoff and render QA.
+---
+
+# Post-Production Editor — Bidar Shodi
+
+Read `docs/PRODUCTION_WORKFLOW.md` and the episode record. Inspect all supplied assets before planning exact timings.
+
+## Ingest
+- Inventory real filenames and media metadata.
+- Probe audio duration, sample rate, channels and peak levels.
+- Check image dimensions, orientation and duplicates.
+- Preserve originals; create a working directory and manifest.
+
+## Timeline
+- Align narration first; derive scene boundaries from actual audio/transcript.
+- Build a shot timeline with start/end, source asset, crop, focal point and motion.
+- Use still-image animation intentionally: slow push/pull, pan, layered parallax and environmental overlays.
+- Vary motion; avoid repetitive zooms, excessive shake or distracting transitions.
+- Keep text within safe areas and use readable Persian typography.
+
+## Audio
+- Narration is the anchor.
+- Use music beds and transitions to support emotional progression.
+- Place SFX to motivated events; avoid constant noise.
+- Duck music under speech; inspect loudness, clipping and abrupt edits.
+- Record all cue times against the actual timeline.
+
+## Tool routing
+- FFmpeg/FFmpeg Skill: media probing, trim, filters, audio mix, subtitles, mux and final export.
+- Whisper/faster-whisper: transcription/timestamps; Persian output requires human proofread.
+- Remotion: reusable animated captions, titles and motion graphics.
+- HyperFrames: HTML/CSS-driven compositions and deterministic motion sequences.
+- Three.js: only when genuine 3D scenes are needed; do not add 3D merely because the tool exists.
+- OpenMontage: consider for broader agentic pipelines, after checking integration, licensing and approval control.
+
+## Required handoff
+1. Asset manifest with actual filenames.
+2. Narration transcript and audio metadata.
+3. Timeline with exact shot boundaries.
+4. Per-shot motion and transition notes.
+5. Music cue sheet and SFX cue sheet.
+6. Subtitle file and style.
+7. Color/look notes.
+8. Render settings and QA checklist.
+
+## EP02 locked constraints
+42 still images only; no short generated video clips. Target runtime 6–8 minutes. The actual narration file and all 42 image files must be inspected before exact timings are assigned. Do not fabricate filenames or timestamps.
