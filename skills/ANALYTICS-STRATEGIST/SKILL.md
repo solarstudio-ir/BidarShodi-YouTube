@@ -33,3 +33,10 @@ Use actual YouTube Studio data supplied by the user or a connected authorized so
 - What cannot be concluded
 - Recommended experiment
 - Success criteria
+
+## راهنمای فارسی
+- فقط از دادهٔ واقعی YouTube Studio استفاده کن و هیچ عددی نساز.
+- بازهٔ زمانی و حجم نمونه را قبل از نتیجه‌گیری بررسی کن.
+- ایمپرشن، CTR، ریتنشن، میانگین زمان تماشا و منبع ترافیک را از هم تفکیک کن.
+- علت‌های احتمالی را «فرضیه» بنویس، نه واقعیت قطعی.
+- برای هر پیشنهاد، آزمایش کوچک، معیار موفقیت و بازهٔ ارزیابی تعیین کن.
