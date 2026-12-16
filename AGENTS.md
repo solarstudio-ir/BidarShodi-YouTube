@@ -10,6 +10,8 @@ Before acting, read:
 4. `docs/PRODUCTION_WORKFLOW.md`
 5. The relevant episode record
 6. `skills/README.md` and the task-matched skill file
+7. For end-to-end episode orchestration, load `skills/bidar-shodi-episode-producer/SKILL.md`.
+8. For EP02 editing, also read `episodes/EP02-EDIT-BLUEPRINT.md` and `docs/CLAUDE-EDIT-HANDOFF.md`.
 
 Search the repository for existing decisions and assets before asking the user to repeat information.
 
