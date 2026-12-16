@@ -16,12 +16,12 @@ These are original Bidar Shodi playbooks, designed to be portable across agents.
 | Tool / project | Type | Best use | Source |
 |---|---|---|---|
 | FFmpeg | CLI / media framework | Encode, filter, mux, audio processing and exports | https://ffmpeg.org/ |
-| FFmpeg Skill (kajisho5) | Agent skill + local tools/MCP | Structured local edit operations, captions, audio, verification | https://github.com/kajisho5/ffmpeg-skill |
+| FFmpeg Skill (kajisho5) | Agent skill + local tools/MCP | Structured local edit operations, captions, audio, verification | https://github.com/kajisho5/ffmpeg-skill |\n| Claude FFmpeg Skill (ychoi-kr) | Claude Code skill / reference playbook | FFmpeg command recipes and editing workflows; compare against the maintained typed-tool option above | https://github.com/ychoi-kr/claude-ffmpeg-skill |
 | Agent Video Editing Skills | Multi-agent skill collection | FFmpeg, Remotion, MoviePy, captions, voiceover and export playbooks | https://github.com/iamaanahmad/agents-video-editing-skills |
 | Whisper | Speech recognition model/CLI | Transcription and timestamped text; review Persian output | https://github.com/openai/whisper |
 | faster-whisper | Whisper implementation | Efficient local transcription | https://github.com/SYSTRAN/faster-whisper |
 | yt-dlp | CLI downloader | Authorized downloads and media metadata; respect copyright/platform terms | https://github.com/yt-dlp/yt-dlp |
-| Ghost Editor | Editing project / skill | Automated rough-cut workflow; evaluate OS and input assumptions first | https://github.com/kurbaitaev/ghost-editor |
+| Ghost Editor | Editing project / skill | Automated talking-head rough-cut workflow; upstream currently documents Mac/Apple Silicon requirements and is not a direct fit for a still-image historical documentary | https://github.com/kurbaitaev/ghost-editor |
 | Claude Shorts | Claude-oriented project/skill | Repurpose long-form source into vertical Shorts; optional, not part of EP02 edit | https://github.com/AgriciDaniel/claude-shorts |
 | auto-editor | CLI | Silence/segment-based rough cuts | https://github.com/WyattBlue/auto-editor |
 | MoviePy | Python library | Programmatic timeline and compositing when FFmpeg alone is awkward | https://github.com/Zulko/moviepy |
@@ -35,7 +35,7 @@ These are original Bidar Shodi playbooks, designed to be portable across agents.
 | OpenMontage | Agentic video production system | End-to-end research, assets, editing and composition pipelines | https://github.com/calesthio/OpenMontage |
 | Video Shotcraft | Agent skill / Remotion recipes | Shot design, storyboard recipes, cinematic motion and previews | https://github.com/Vincentwei1021/video-shotcraft |
 | Motion Skills | Agent skill collection | Motion design and animation guidance | https://github.com/iart-ai/motion-skills |
-| MotionClone | Video/motion recreation tool | Analyze/recreate motion references; inspect license and limitations before use | https://github.com/blixvip/MotionClone |
+| MotionClone | Video/motion recreation tool | Analyze/recreate motion references; upstream states no project-wide open-source license is assigned, so do not assume commercial/redistribution rights | https://github.com/blixvip/MotionClone |
 | Three.js | JavaScript 3D library | Custom 3D scenes, camera work and WebGL graphics | https://threejs.org/ |
 | Three.js Skills | Agent skills | Agent guidance for Three.js scenes and animation | https://github.com/cloudai-x/threejs-skills |
 | Lottie | Animation format/tooling | Lightweight vector motion graphics | https://github.com/airbnb/lottie-web |
