@@ -72,3 +72,16 @@ Adjust based on story and actual narration; do not pad to hit a target duration.
 
 ## 7. English summary
 Select ideas before scripting. Research from primary sources, archaeology and modern scholarship. Maintain a claim ledger and label uncertainty. Deliver Master, Voice and Subtitle scripts separately. Every scene must advance story, emotion or understanding. Use honest packaging, selective Persian diacritics and separate English performance notes. Never guarantee performance metrics.
+
+---
+
+## نسخهٔ فارسی | استانداردهای تحریریه
+- پیش از تأیید موضوع و زاویه، سناریوی کامل ننویسید.
+- برای هر ایده، سؤال مرکزی، وعده به مخاطب، نقش مُرَکَّب، کشش داستانی، ظرفیت بصری، کیفیت شواهد و تفاوت با اپیزودهای قبلی را مشخص کنید.
+- تحقیق باید منابع باستانی، شواهد باستان‌شناختی و پژوهش‌های جدید را جداگانه بررسی کند.
+- دفتر ثبت ادعا بسازید: ادعا، منبع، میزان اطمینان، شواهد مخالف و عبارت مجاز برای نریشن.
+- Master Script، Voice Script و Subtitle Script سه خروجی جدا هستند.
+- هر صحنه باید اطلاعات، احساس، خطر، چرخش یا پرسش تازه‌ای ایجاد کند.
+- عنوان و کاور باید کنجکاوی واقعی ایجاد کنند؛ وعدهٔ دروغ و تضمین وایرال‌شدن ممنوع.
+- فارسی محاوره‌ای و روان بنویسید؛ اعراب را فقط برای نام‌ها و واژه‌های مبهم به کار ببرید.
+- دستورهای اجرای صدا را انگلیسی و جدا از متن گفتاری نگه دارید؛ بی‌صدا بودن تگ‌های کروشه را فرض نکنید.
