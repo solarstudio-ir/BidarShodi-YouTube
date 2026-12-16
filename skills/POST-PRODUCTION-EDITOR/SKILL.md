@@ -80,3 +80,4 @@ Follow `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` as a mandatory channel-wide 
 - Use silence deliberately; avoid constant generic ambience and licensed-asset uncertainty.
 - Deliver editable source, reproducible manifest/commands, cue sheets, proofread subtitles, final render and QA report.
 - Watch/listen to the complete export, not just a metadata probe or sample frame.
+undefined
