@@ -26,6 +26,33 @@
 | 6. The Truth Behind the Fire | 31–36 | Aftermath, ancient accounts and competing explanations | Slow down; clear visual hierarchy for evidence vs hypothesis |
 | 7. The Last Embers | 37–42 | Emotional resolution and historical reflection | Quiet, reflective ending; hold final image and let sound breathe |
 
+## 2A. Actual filename matching and editorial order (mandatory ingest rule)
+
+The delivered image files may use descriptive names such as:
+- `Character_waking_up_in_fire_90b4ec77`
+- `Character_showing_fear_in_palace_6c1438a0`
+- `Character_walking_away_from_palace_d40322fb`
+- `Man_overlooking_palace_complex_62576b18`
+
+These are examples of the user's real filename style, not a complete asset list. Preserve each complete original filename, including its trailing unique identifier/hash and extension. Never rename originals and never discard the suffix.
+
+**Matching procedure**
+1. Inventory every image and record its exact filename, extension, dimensions, orientation and file hash.
+2. Use descriptive filename words as search clues only. Match each image to the 42 editorial IDs below by inspecting the actual image, composition, character/action, setting and continuity.
+3. Create a contact sheet for all candidate images. Do not assign a shot from filename text alone.
+4. If two files could match one shot, if a filename is misleading, or if a shot has no clear candidate, flag it in the manifest and request the user's decision. Do not silently guess.
+5. Once confirmed, create a mapping table: `editorial_id, part, shot_number, scene_title, exact_original_filename, file_hash, visual_match_confidence, notes`.
+6. The final edit order is the editorial ID order in Section 3: P01 images 01–06, P02 images 07–12, P03 images 13–18, P04 images 19–24, P05 images 25–30, P06 images 31–36, and P07 images 37–42. This is the narrative order, not alphabetical filename order.
+7. Keep the original filenames in the edit project and manifest. If the editor needs shorter working aliases, create aliases only in a separate working-copy folder and preserve a reversible mapping to the originals.
+
+**Known semantic clues (not final assignments):**
+- `Character_waking_up_in_fire_...` is a strong candidate for E02_P01_IMG01 — Morakab Wakes in the Fire.
+- `Character_showing_fear_in_palace_...` is a strong candidate for E02_P01_IMG02 — Fear Close-up.
+- `Character_walking_away_from_palace_...` must be visually checked against the escape / final-walk shots; the filename alone is insufficient to choose between them.
+- `Man_overlooking_palace_complex_...` must be visually checked to determine whether it belongs to the Persepolis establishing sequence or an Alexander-related scene. Do not assume the man is Alexander without visual/contextual confirmation.
+
+Do not create exact shot timestamps at this stage. First confirm the image-to-shot mapping, then align the 42 stills to the actual ElevenLabs narration and its real duration. Never distribute the runtime evenly across 42 images.
+
 ## 3. Shot manifest — 42 stills
 **Important:** IDs below are editorial IDs, not confirmed filenames. During ingest, map each ID to the actual file. Do not rename or overwrite originals without approval.
 
