@@ -28,6 +28,18 @@ Do not begin editing immediately. First:
 5. Propose a verified timeline based on the real narration. Do not fabricate timestamps.
 6. Wait for approval before destructive, irreversible or expensive operations.
 
+### Filename convention and exact 42-shot order — mandatory
+
+The image files may have descriptive filenames with a unique suffix, for example `Character_waking_up_in_fire_90b4ec77`, `Character_showing_fear_in_palace_6c1438a0`, `Character_walking_away_from_palace_d40322fb`, and `Man_overlooking_palace_complex_62576b18`. These are examples only, not the complete inventory.
+
+- Preserve exact filenames, extensions and suffix/hash identifiers. Do not rename or overwrite originals.
+- Filename semantics are clues, not proof. Inspect every actual image and build a contact sheet before assigning it to a shot.
+- Follow the exact editorial order in `episodes/EP02-EDIT-BLUEPRINT.md`: 01–06 Part 1 (fire cold open), 07–12 Part 2 (Persepolis before the fire), 13–18 Part 3 (Alexander arrives), 19–24 Part 4 (banquet and spark), 25–30 Part 5 (escape), 31–36 Part 6 (truth behind the fire), 37–42 Part 7 (last embers).
+- Do not sort alphabetically by filename. Do not force a match from a filename alone. Flag ambiguous or missing matches for user confirmation.
+- Create a manifest mapping every editorial ID to the exact original filename and file hash. Keep any short aliases only in a working-copy folder with a reversible mapping.
+- Known likely matches: `Character_waking_up_in_fire_...` → candidate for shot 01; `Character_showing_fear_in_palace_...` → candidate for shot 02. The walking-away and man-overlooking filenames are ambiguous until the actual image is inspected; do not assign them by guess.
+- Only after all 42 visual matches are verified should you align them to the actual ElevenLabs narration. The audio determines exact shot timing; never invent timestamps or divide runtime into 42 equal durations.
+
 ### Editing requirements after approval
 - Build the timeline around the narration's actual speech and pauses.
 - Use varied, restrained motion per shot; no repetitive default zoom on every image.
