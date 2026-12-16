@@ -73,6 +73,10 @@ Never invent assets, timestamps, analytics, release dates or episode details. Se
 - `docs/CHANNEL_BIBLE.md`: channel, audience, tone, Morakab
 - `docs/EDITORIAL_STANDARDS.md`: research, ideation, retention, packaging
 - `docs/PRODUCTION_WORKFLOW.md`: production and handoff pipeline
+- `docs/CLAUDE-EDIT-HANDOFF.md`: copy-ready Claude post-production brief
+- `docs/SKILL-INSTALLATION.md`: skill installation and compatibility notes
+- `docs/EPISODE-STATUS.md`: confirmed episode status board
+- `docs/ASSET-MANIFEST-TEMPLATE.csv`, `docs/TIMELINE-TEMPLATE.csv`: ingest and edit templates
 - `episodes/EP01-ACHAEMENID-WAKEUP.md`, `episodes/EP02-PERSEPOLIS-FIRE.md`: episode records
 - `skills/README.md`: curated external tools and custom skills
 - `skills/*/SKILL.md`: channel-specific agent playbooks
