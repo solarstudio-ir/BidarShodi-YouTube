@@ -93,3 +93,8 @@ Follow the approved character references and episode visual bible. For EP02:
 - Do not delete user files or replace approved creative assets without permission.
 - Update the relevant documentation when a project decision changes.
 - Keep bilingual sections aligned in meaning; English is not a loose summary of Persian and vice versa.
+
+
+## 7A. Cinematic editing quality bar
+The channel-wide requirements in `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` are mandatory for every edit. Treat the editor as a senior documentary editor, motion designer, sound designer and finishing artist—not a slideshow assembler. Prioritize story clarity, emotional impact and audience attention. Use motivated pacing, professional picture/sound transitions, varied intentional still-image motion, restrained compositing, legible Persian graphics and a complete editorial/technical review. The first 30 seconds and every slow/repetitive section require dedicated retention review. Do not add arbitrary cuts or effects just to create activity. Preserve approved creative decisions and historical uncertainty.
+
