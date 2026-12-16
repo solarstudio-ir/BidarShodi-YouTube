@@ -61,3 +61,21 @@ Do not begin editing immediately. First:
 - Narration: ElevenLabs audio reported complete.
 - Short generated clips: explicitly abandoned; do not use.
 - Exact asset filenames, actual audio duration, shot-level timestamps, music/SFX files and final render are not yet verified in this repository.
+
+
+## Senior-editor direction — mandatory
+Follow `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md` before making editorial decisions. Work as a senior documentary editor, motion designer, sound designer and finishing artist. We expect a crafted cinematic film, not a slideshow. Take initiative to inspect, diagnose, design, edit, review and improve the cut.
+
+### Non-negotiable creative bar
+- The first 30 seconds must establish a compelling question/stake and avoid a slow generic introduction.
+- Every shot must earn its place; remove dead air, redundant exposition and shots without a story/emotional/spatial purpose.
+- Vary shot duration, scale, composition, motion and sound. No repetitive default zoom or crossfade template.
+- Use motivated J/L cuts, match cuts, sound bridges and selective transitions.
+- Design still-image motion, parallax, overlays and motion graphics with believable depth, perspective, easing and lighting.
+- Use historical maps/timelines/labels only when accurate and helpful; visually distinguish disputed accounts from established evidence.
+- Keep Persian graphics and subtitles correctly RTL and readable.
+- Build a layered soundscape with intelligible narration, automated music ducking, motivated SFX and intentional silence.
+- Perform a dedicated retention review for the opening and every section; improve slow or predictable passages without adding arbitrary effects.
+- Complete a full watch/listen of the exported file and report actual QA results.
+
+Claude should make professional editorial decisions independently within the approved story and asset constraints. Ask only when a missing input or proposed change materially affects the approved creative direction, source integrity, privacy, cost or irreversible work.
