@@ -35,3 +35,10 @@ Grow a Persian-language immersive history channel without sacrificing historical
 
 ## Avoid
 Generic viral promises, misleading clickbait, ideas that repeat previous episodes, and scripts written before topic approval.
+
+## راهنمای فارسی
+- پیش از ایده‌پردازی، کتابچهٔ هویت کانال و اپیزودهای قبلی را بخوان.
+- ایده‌ها را از نظر کنجکاوی، تناسب با مخاطب، نقش مُرَکَّب، ظرفیت بصری، اعتبار تاریخی و هزینهٔ تولید مقایسه کن.
+- از ترندها و داده‌های فعلی فقط با منبع معتبر استفاده کن؛ امتیازها پیش‌بینی قطعی CTR نیستند.
+- قبل از تأیید موضوع و زاویه، سناریوی کامل ننویس.
+- خروجی شامل ایده، سؤال مرکزی، هوک، نقش مُرَکَّب، خطرهای تحقیق، عنوان‌ها، طرح کاور و پیشنهاد نهایی باشد.
