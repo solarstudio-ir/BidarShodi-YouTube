@@ -36,3 +36,10 @@ Read `docs/EDITORIAL_STANDARDS.md` and the relevant episode file.
 
 ## EP02 caution
 The event is around 330 BCE; parts of the Persepolis royal complex burned. Ancient accounts differ. The banquet/Thais narrative is an ancient account, not a proven fact. Archaeological evidence for fire does not establish a single exact motive. Morakab is fictional.
+
+## راهنمای فارسی
+- سؤال و محدودهٔ زمانی/مکانی تحقیق را دقیق کن.
+- منابع باستانی، شواهد مادی و پژوهش‌های دانشگاهی جدید را جداگانه بررسی کن.
+- برای هر ادعا منبع، میزان اطمینان، شواهد مخالف و عبارت امن برای نریشن را ثبت کن.
+- روایت یک مورخ باستانی را واقعیت قطعی معرفی نکن.
+- حضور مُرَکَّب در گذشته بازسازی تخیلی است، نه شهادت تاریخی.
