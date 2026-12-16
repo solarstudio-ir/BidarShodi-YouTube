@@ -168,3 +168,18 @@ QA:
 - Any chosen music/SFX assets and license information.
 
 Until these inputs are available, this document remains a blueprint and must not claim that a timeline or render has been completed.
+
+
+## 10. Senior-editor execution bar
+This blueprint must be executed under `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`. The 42 stills are raw visual ingredients for a cinematic edit—not 42 slides to display in order with identical movement.
+
+- **Opening:** Treat shots 01–05 as a deliberate cold-open sequence. Establish danger and a question immediately; control the escalation and use the flashback transition in shot 06 as a meaningful contrast. Review the first 30 seconds separately.
+- **Pacing:** Let the calm grandeur of Part 2 breathe, progressively tighten Part 3, create unease in Part 4, deliver the strongest visual/audio intensity in Part 5, then intentionally reduce density in Parts 6–7.
+- **Shot grammar:** vary framing, focal point, motion direction, movement speed, duration and holds. Use hard cuts, match cuts, sound bridges and selective dissolves according to meaning. Do not apply the same zoom or transition to all 42 images.
+- **Motion graphics:** use restrained animated titles, source labels, maps or timelines only where they clarify the history. Distinguish ancient-source accounts from established evidence. Persian typography must be legible and RTL-correct.
+- **Compositing:** fire, smoke, embers and light must respect perspective, depth, occlusion and scene lighting. No generic overlay pasted identically onto every shot.
+- **Sound:** design an intentional arc across all seven parts. Narration stays intelligible; music ducking, motivated SFX, sound bridges and selective silence shape the emotional rhythm.
+- **Retention review:** identify dead air, repeated information, static stretches, predictable transitions and weak payoffs. Improve them without arbitrary cuts or unsupported clickbait.
+- **Final review:** watch/listen to the complete rendered file and report actual editorial and technical QA.
+
+The editor may make strong creative decisions inside these constraints; preserve the approved script, Morakab design, historical caveats, 42-image limit and no-generated-video-clips rule.
