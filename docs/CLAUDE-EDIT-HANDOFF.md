@@ -114,3 +114,19 @@ The exact final Persian text submitted to ElevenLabs is not currently stored in 
 - Maintain correct perspective, occlusion, lighting, scale and color. Protect Morakab and architectural geometry. No generated video clips: animate only the approved stills and designed post-production layers.
 - Use clean masks, stable tracking, controlled keyframes and restrained motion blur. Check for warping, halos, flicker, banding and edge artifacts at full resolution.
 - Test representative complex effects before scaling up. Preserve editable project/source files and reproducible commands. Never claim to have used a skill/tool that was not actually available and applied.
+
+## Captain visual identity — mandatory reference for EP02
+
+Before editing or designing a style test, open the repository-root image **`captain o negah.PNG`**. This exact PNG is the visual source of truth for the Captain style. Captain means the complete visual language of the reference—not only subtitles and not a generic preset.
+
+- **Painterly 2D look:** preserve the cinematic hand-painted / illustrated animation-frame appearance, organic ink/brush texture and soft illustrated edges. Do not convert the episode to photorealistic footage, glossy 3D, flat vector art or generic AI-video visuals.
+- **Warm palette:** amber, honey-gold, sepia, ochre, aged wood and deep umber. Retain luminous warm highlights and rich brown shadows. No cold blue/teal grade.
+- **Lighting and atmosphere:** soft directional golden light, gentle bloom, natural shadow falloff, subtle haze and restrained dust/particles. Keep every effect motivated by the scene.
+- **Cinematic depth:** layered compositions, foreground framing/occlusion, subject separation and shallow depth of field / soft background defocus where supported by the source image.
+- **Morakab continuity:** preserve the approved black ink-drop silhouette, bright expressive eyes, scarf/costume and proportions. Never add a mouth, nose, pupils or other unapproved facial features.
+- **Persian Captain captions:** bold warm-ivory/cream Vazirmatn, strong dark brown/near-black outline and controlled soft shadow. Correct RTL shaping; consistent lower-safe-area placement; adapt only when needed to avoid covering Morakab's eyes or important details. Use plain Persian without harakat and match the approved ElevenLabs narration word-for-word. No karaoke highlighting, bouncing text, neon caption effects or unnecessary boxes.
+- **Motion language:** professional, smooth, weighty camera movement through the painted stills—subtle 2.5D push/pull, pans, restrained parallax and motivated reveals with polished easing. Do not distort the artwork. Fire, smoke, embers and light must match the painterly material, perspective, depth and warm lighting; never paste photorealistic stock overlays onto the illustration.
+- **Do not use:** cold blue/teal grading, hard digital sharpening, excessive shake, flashy transitions, repetitive zoom presets, glossy 3D conversion or effects that compete with the story.
+
+### Mandatory style test and review
+Create two representative tests before applying the look throughout EP02: (1) a Morakab close-up and (2) a wide Persepolis/architectural frame. Compare them directly with `captain o negah.PNG` for palette, painterly texture, lighting, depth, character design, caption treatment and motion. Preserve the Captain identity throughout the final render unless the user explicitly approves a change.
