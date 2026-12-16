@@ -30,3 +30,10 @@ Read the channel bible, editorial standards and episode research dossier before 
 - Keep English emotion/delivery cues separate from the text field sent to TTS.
 - Never assume bracketed text is silent. Check exact ElevenLabs model/mode documentation and test a short sample.
 - Do not insert unsupported audio tags.
+
+## راهنمای فارسی
+- متن را طبیعی، شنیدنی و مناسب نریشن فارسی بنویس؛ نه ترجمهٔ تحت‌اللفظی و خشک.
+- مستر اسکریپت، متن مخصوص ElevenLabs و زیرنویس را جدا تحویل بده.
+- اعراب‌گذاری هدفمند باشد؛ نام مُرَکَّب در صورت نیاز «مُرَکَّب» نوشته شود.
+- حس، سرعت، مکث و لحن را به انگلیسی و در بخشی جدا ثبت کن.
+- فرض نکن هر متنی داخل کروشه قرار بگیرد، توسط ElevenLabs خوانده نمی‌شود؛ مدل و حالت دقیق را بررسی و نمونهٔ کوتاه تست کن.
