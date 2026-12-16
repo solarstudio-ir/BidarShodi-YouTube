@@ -47,3 +47,11 @@ Read `docs/PRODUCTION_WORKFLOW.md` and the episode record. Inspect all supplied 
 
 ## EP02 locked constraints
 42 still images only; no short generated video clips. Target runtime 6–8 minutes. The actual narration file and all 42 image files must be inspected before exact timings are assigned. Do not fabricate filenames or timestamps.
+
+## راهنمای فارسی
+- ابتدا فایل‌های واقعی را فهرست و مشخصات تصویر و صدا را بررسی کن؛ فایل اصلی را دست‌نخورده نگه دار.
+- تایم‌لاین را بر اساس نریشن واقعی بساز، نه زمان‌های حدسی.
+- برای تصاویر ثابت از زوم و پن سینمایی، پارالاکس محدود و افکت‌های محیطی هدفمند استفاده کن؛ حرکت تکراری و بی‌دلیل نده.
+- موسیقی و افکت نباید وضوح نریشن را کم کنند؛ کلیپ صدا، سکوت ناخواسته و پرش ناگهانی را بررسی کن.
+- برای تدوین، شات‌لیست، تایم‌کد، حرکت، ترنزیشن، موسیقی، SFX، زیرنویس، تنظیمات خروجی و چک‌لیست QA تحویل بده.
+- در EP02 فقط ۴۲ تصویر ثابت استفاده کن و هیچ کلیپ ویدیویی کوتاه تولیدشده‌ای وارد تدوین نکن.
