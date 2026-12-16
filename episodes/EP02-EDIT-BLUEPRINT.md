@@ -210,3 +210,40 @@ This blueprint must be executed under `docs/CINEMATIC-POST-PRODUCTION-STANDARD.m
 - **Final review:** watch/listen to the complete rendered file and report actual editorial and technical QA.
 
 The editor may make strong creative decisions inside these constraints; preserve the approved script, Morakab design, historical caveats, 42-image limit and no-generated-video-clips rule.
+
+
+## 11. EP02 Persian typography, Captain captions and narration source — LOCKED
+
+### Language and visual continuity
+- Keep the edit, on-screen text, titles, labels and subtitles in Persian, matching the visual language and editorial identity established in EP01.
+- Use **Vazirmatn** as the primary Persian typeface throughout. Use its available weights (Regular/Medium/SemiBold/Bold) to establish hierarchy; do not introduce unrelated Persian fonts.
+- All Persian text must be true RTL, correctly shaped, properly aligned and checked for punctuation, numerals, line breaks and safe margins.
+- Maintain the same restrained, cinematic title/subtitle treatment as EP01. Typography should feel intentional and premium, not like a default subtitle preset.
+
+### Captain / subtitle text must be plain Persian
+- The on-screen caption/subtitle text must match the approved ElevenLabs narration word-for-word, but **must not contain harakat/diacritics**. Use ordinary, clean Persian spelling so captions remain visually simple and readable.
+- Do not remove, add, paraphrase, reorder or "improve" words to make the captions fit. Adjust segmentation and timing instead.
+- Keep pronunciation aids used for ElevenLabs (for example selective diacritics in مُرَکَّب) out of the Captain/caption text. The spoken audio remains the timing and wording reference.
+- Do not burn delivery/emotion directions, square-bracket notes or editor instructions into subtitles.
+- Proofread names and Persian orthography manually after transcription. Whisper output is only a draft.
+
+### Approved narration source — exact text required
+The final Persian ElevenLabs narration is reported as generated, but its exact approved text is **not currently present in this repository's EP02 script/roadmap files**. Do not reconstruct it from the episode summary, invent missing lines, or substitute a newly written script.
+- Before final subtitle creation, obtain the exact text that was actually submitted to ElevenLabs (including its final paragraph/section order).
+- Preserve that text verbatim in a dedicated source document, recommended path: `episodes/EP02-NARRATION-ELEVENLABS-SOURCE.md`.
+- Keep two clearly separated representations in that document: (1) the exact ElevenLabs input, preserving any pronunciation diacritics actually used; (2) a Captain/caption copy with harakat removed only, with wording and order otherwise identical.
+- Use the ElevenLabs audio plus the verified source text together to create the final transcript and timed SRT/ASS. If audio and text differ, report every discrepancy; do not silently choose one.
+- Until the exact source text is supplied and verified, mark the narration transcript and final subtitles as BLOCKED / NOT VERIFIED. Continue with asset ingest and other independent work.
+
+## 12. Professional motion-design and skill execution requirements
+
+Claude must act as a senior motion designer and use the repository's installed skills as an executable workflow, not merely mention them:
+1. Read `AGENTS.md`, `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`, `skills/POST-PRODUCTION-EDITOR/SKILL.md`, the EP02 episode record and this blueprint.
+2. Inspect the available Claude/project skills and installed editing tools. Read and apply relevant official skills/instructions for FFmpeg, Remotion, motion graphics, compositing, audio, subtitles and render QA when available. Do not claim a skill was used unless it was actually read and applied.
+3. Select techniques based on the image and story beat. Build professional, controlled movement such as eased 2.5D camera moves, clean parallax, depth-aware push/pull, motivated reveals, tracked callouts, animated maps/timelines, layered atmosphere, particle/ember work, firelight interaction, masking and compositing where technically justified.
+4. Use advanced techniques only when source resolution and clean layer separation support them. Protect Morakab's silhouette/eyes, architecture, perspective and image integrity. No AI-generated video clips; all motion must be post-production animation of the 42 approved stills and designed graphic/effect layers.
+5. Every shot needs a written motion plan: purpose, movement, focal point, scale range, easing curve, layer/depth strategy, effect layers, transition and any technical risk. Vary the motion grammar; no repeated preset across all shots.
+6. Effects must be cinematic and integrated: correct perspective, occlusion, depth, light direction, color, scale and motion blur where appropriate. Avoid stock-overlay repetition, excessive glow, random shake, overdone particles and effects that obscure story details.
+7. Use professional motion curves (eased acceleration/deceleration), deliberate keyframe spacing, clean masks/edges, stable tracking, subtle motion blur only where it improves realism, and restrained compositing. Review at full resolution for warping, halos, flicker, banding and edge artifacts.
+8. Create a small style test / representative motion proof before applying a complex technique across the episode. Keep editable source and reproducible project files. If a required skill/tool is unavailable, state that accurately and use a documented alternative; never pretend a tool or plugin exists.
+
