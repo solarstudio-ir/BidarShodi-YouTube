@@ -72,3 +72,7 @@ Use directories to discover candidates, then verify the upstream project's own r
 5. Do not vendor third-party source code into this repository unless its license allows it and attribution is preserved.
 6. A link in this catalog does not mean the tool is installed or connected.
 7. Before a production edit, run a small test on copies of sample media and verify the result.
+
+
+## Mandatory post-production quality standard
+Before any edit, read `docs/CINEMATIC-POST-PRODUCTION-STANDARD.md`. This is the channel-wide quality bar for Claude and every editing agent: cinematic story-led editing, retention review, intentional still-image motion, professional motion graphics/compositing, layered sound design, Persian typography and full-playback QA. A repetitive slideshow or generic effects-template edit is not acceptable.
